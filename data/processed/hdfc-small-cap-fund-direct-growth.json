@@ -1,18 +1,22 @@
 {
     "title": "HDFC Small Cap Fund Direct Growth",
-    "overview": "Category: Equity - Small Cap. Risk Description: Moderately High Riskometer risk. NAV: 155.445 (as of 27-Nov-2026). AUM: \u20b938960.36 Cr. Launch Date: 01-Jan-2013.",
+    "overview": "Category: Equity - Small Cap. Risk Description: Moderately High Riskometer risk. NAV: 156.254 (as of 01-Dec-2026). AUM: \u20b938960.36 Cr. Launch Date: 01-Jan-2013.",
     "expense_ratio": "Expense Ratio: 0.79%",
     "exit_load": "Exit Load: Exit load of 1% if redeemed within 1 year",
     "minimum_investment": "Minimum SIP Investment: \u20b9100. Minimum Additional Investment: \u20b9100.",
     "benchmark": "Benchmark: BSE 250 SmallCap Total Return Index",
     "fund_management": [
         {
-            "name": "Dhruv Muchhal",
-            "bio": "Education: Mr. Dhruv has done B.Com, CA and CFA. Experience: Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells"
-        },
-        {
             "name": "Chirag Setalvad",
             "bio": "Education: Mr. Setalvad is a B. Sc and MBA from University of North Carolina.. Experience: Prior to joining HDFC AMC he has worked with New Vernon Advisory Services Ltd., HDFC AMC and ING Barings N.V."
+        },
+        {
+            "name": "Gopal Agrawal",
+            "bio": "Education: Mr.Agrawal is a B.E and MBM.. Experience: Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL."
+        },
+        {
+            "name": "Harish Bihani",
+            "bio": "Education: Mr. Bihani has done MBA in Finance. Experience: Prior to joining HDFC Mutual Fund, he has worked with Kotak Mutual Fund, ICICI Prudential Mutual Fund, SBI Mutual Fund, Kotak Instituitional Equities, CIMB Securities, RBS Equities India Pvt. Ltd., Indiabulls Securities Ltd. and Reliance Equities International Pvt. Ltd."
         }
     ]
 }

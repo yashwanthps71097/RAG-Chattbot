@@ -1,7 +1,7 @@
 [
     {
         "id": "hdfc-large-cap-fund-direct-growth#overview",
-        "text": "[HDFC Large Cap Fund Direct Growth] Category: Equity - Large Cap. Risk Description: Moderately High Riskometer risk. NAV: 1283.744 (as of 27-Nov-2026). AUM: \u20b937466.3 Cr. Launch Date: 01-Jan-2013.",
+        "text": "[HDFC Large Cap Fund Direct Growth] Category: Equity - Large Cap. Risk Description: Moderately High Riskometer risk. NAV: 1299.188 (as of 01-Dec-2026). AUM: \u20b937466.3 Cr. Launch Date: 01-Jan-2013.",
         "metadata": {
             "scheme_name": "HDFC Large Cap Fund Direct Growth",
             "slug": "hdfc-large-cap-fund-direct-growth",
@@ -11,7 +11,7 @@
     },
     {
         "id": "hdfc-large-cap-fund-direct-growth#expense_ratio",
-        "text": "[HDFC Large Cap Fund Direct Growth] Expense Ratio: 0.99%",
+        "text": "[HDFC Large Cap Fund Direct Growth] Expense Ratio: 0.98%",
         "metadata": {
             "scheme_name": "HDFC Large Cap Fund Direct Growth",
             "slug": "hdfc-large-cap-fund-direct-growth",
@@ -73,7 +73,7 @@
     },
     {
         "id": "hdfc-defence-fund-direct-growth#overview",
-        "text": "[HDFC Defence Fund Direct Growth] Category: Equity - Thematic. Risk Description: Very High risk. NAV: 30.832 (as of 27-Nov-2026). AUM: \u20b911130.7 Cr. Launch Date: 02-Jun-2023.",
+        "text": "[HDFC Defence Fund Direct Growth] Category: Equity - Thematic. Risk Description: Very High risk. NAV: 32.247 (as of 01-Dec-2026). AUM: \u20b911130.7 Cr. Launch Date: 02-Jun-2023.",
         "metadata": {
             "scheme_name": "HDFC Defence Fund Direct Growth",
             "slug": "hdfc-defence-fund-direct-growth",
@@ -83,7 +83,7 @@
     },
     {
         "id": "hdfc-defence-fund-direct-growth#expense_ratio",
-        "text": "[HDFC Defence Fund Direct Growth] Expense Ratio: 0.89%",
+        "text": "[HDFC Defence Fund Direct Growth] Expense Ratio: 0.88%",
         "metadata": {
             "scheme_name": "HDFC Defence Fund Direct Growth",
             "slug": "hdfc-defence-fund-direct-growth",
@@ -156,7 +156,7 @@
     },
     {
         "id": "hdfc-small-cap-fund-direct-growth#overview",
-        "text": "[HDFC Small Cap Fund Direct Growth] Category: Equity - Small Cap. Risk Description: Moderately High Riskometer risk. NAV: 155.445 (as of 27-Nov-2026). AUM: \u20b938960.36 Cr. Launch Date: 01-Jan-2013.",
+        "text": "[HDFC Small Cap Fund Direct Growth] Category: Equity - Small Cap. Risk Description: Moderately High Riskometer risk. NAV: 156.254 (as of 01-Dec-2026). AUM: \u20b938960.36 Cr. Launch Date: 01-Jan-2013.",
         "metadata": {
             "scheme_name": "HDFC Small Cap Fund Direct Growth",
             "slug": "hdfc-small-cap-fund-direct-growth",
@@ -206,17 +206,6 @@
     },
     {
         "id": "hdfc-small-cap-fund-direct-growth#fund_management#0",
-        "text": "[HDFC Small Cap Fund Direct Growth] Fund Management: Dhruv Muchhal. Education: Mr. Dhruv has done B.Com, CA and CFA. Experience: Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
-        "metadata": {
-            "scheme_name": "HDFC Small Cap Fund Direct Growth",
-            "slug": "hdfc-small-cap-fund-direct-growth",
-            "section": "fund_management",
-            "manager_name": "Dhruv Muchhal",
-            "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
-        }
-    },
-    {
-        "id": "hdfc-small-cap-fund-direct-growth#fund_management#1",
         "text": "[HDFC Small Cap Fund Direct Growth] Fund Management: Chirag Setalvad. Education: Mr. Setalvad is a B. Sc and MBA from University of North Carolina.. Experience: Prior to joining HDFC AMC he has worked with New Vernon Advisory Services Ltd., HDFC AMC and ING Barings N.V.",
         "metadata": {
             "scheme_name": "HDFC Small Cap Fund Direct Growth",
@@ -227,8 +216,30 @@
         }
     },
     {
+        "id": "hdfc-small-cap-fund-direct-growth#fund_management#1",
+        "text": "[HDFC Small Cap Fund Direct Growth] Fund Management: Gopal Agrawal. Education: Mr.Agrawal is a B.E and MBM.. Experience: Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.",
+        "metadata": {
+            "scheme_name": "HDFC Small Cap Fund Direct Growth",
+            "slug": "hdfc-small-cap-fund-direct-growth",
+            "section": "fund_management",
+            "manager_name": "Gopal Agrawal",
+            "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+        }
+    },
+    {
+        "id": "hdfc-small-cap-fund-direct-growth#fund_management#2",
+        "text": "[HDFC Small Cap Fund Direct Growth] Fund Management: Harish Bihani. Education: Mr. Bihani has done MBA in Finance. Experience: Prior to joining HDFC Mutual Fund, he has worked with Kotak Mutual Fund, ICICI Prudential Mutual Fund, SBI Mutual Fund, Kotak Instituitional Equities, CIMB Securities, RBS Equities India Pvt. Ltd., Indiabulls Securities Ltd. and Reliance Equities International Pvt. Ltd.",
+        "metadata": {
+            "scheme_name": "HDFC Small Cap Fund Direct Growth",
+            "slug": "hdfc-small-cap-fund-direct-growth",
+            "section": "fund_management",
+            "manager_name": "Harish Bihani",
+            "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+        }
+    },
+    {
         "id": "hdfc-mid-cap-fund-direct-growth#overview",
-        "text": "[HDFC Mid Cap Fund Direct Growth] Category: Equity - Mid Cap. Risk Description: Moderately High risk. NAV: 232.014 (as of 27-Nov-2026). AUM: \u20b9100687.07 Cr. Launch Date: 01-Jan-2013.",
+        "text": "[HDFC Mid Cap Fund Direct Growth] Category: Equity - Mid Cap. Risk Description: Moderately High risk. NAV: 233.618 (as of 01-Dec-2026). AUM: \u20b9100687.07 Cr. Launch Date: 01-Jan-2013.",
         "metadata": {
             "scheme_name": "HDFC Mid Cap Fund Direct Growth",
             "slug": "hdfc-mid-cap-fund-direct-growth",
@@ -300,7 +311,7 @@
     },
     {
         "id": "hdfc-gold-etf-fund-of-fund-direct-plan-growth#overview",
-        "text": "[HDFC Gold ETF Fund of Fund Direct Plan Growth] Category: Commodities - Gold. Risk Description: Moderately High Riskometer risk. NAV: 39.0731 (as of 27-Nov-2026). AUM: \u20b911488.11 Cr. Launch Date: 01-Jan-2013.",
+        "text": "[HDFC Gold ETF Fund of Fund Direct Plan Growth] Category: Commodities - Gold. Risk Description: Moderately High Riskometer risk. NAV: 38.6819 (as of 01-Dec-2026). AUM: \u20b911488.11 Cr. Launch Date: 01-Jan-2013.",
         "metadata": {
             "scheme_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
             "slug": "hdfc-gold-etf-fund-of-fund-direct-plan-growth",
