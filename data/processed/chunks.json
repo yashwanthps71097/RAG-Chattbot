@@ -1,7 +1,7 @@
 [
     {
         "id": "hdfc-large-cap-fund-direct-growth#overview",
-        "text": "[HDFC Large Cap Fund Direct Growth] Category: Equity - Large Cap. Risk Description: Moderately High Riskometer risk. NAV: 1289.73 (as of 07-Dec-2026). AUM: \u20b937466.3 Cr. Launch Date: 01-Jan-2013.",
+        "text": "[HDFC Large Cap Fund Direct Growth] Category: Equity - Large Cap. Risk Description: Moderately High Riskometer risk. NAV: 1294.669 (as of 09-Dec-2026). AUM: \u20b937466.3 Cr. Launch Date: 01-Jan-2013.",
         "metadata": {
             "scheme_name": "HDFC Large Cap Fund Direct Growth",
             "slug": "hdfc-large-cap-fund-direct-growth",
@@ -62,18 +62,29 @@
     },
     {
         "id": "hdfc-large-cap-fund-direct-growth#fund_management#1",
-        "text": "[HDFC Large Cap Fund Direct Growth] Fund Management: Dhruv Muchhal. Education: Mr. Dhruv has done B.Com, CA and CFA. Experience: Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
+        "text": "[HDFC Large Cap Fund Direct Growth] Fund Management: Bhagyesh Kagalkar. Education: Mr. Kagalkar is a B.E. (Production) and MMS (Finance). Experience: Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.",
         "metadata": {
             "scheme_name": "HDFC Large Cap Fund Direct Growth",
             "slug": "hdfc-large-cap-fund-direct-growth",
             "section": "fund_management",
-            "manager_name": "Dhruv Muchhal",
+            "manager_name": "Bhagyesh Kagalkar",
+            "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
+        }
+    },
+    {
+        "id": "hdfc-large-cap-fund-direct-growth#fund_management#2",
+        "text": "[HDFC Large Cap Fund Direct Growth] Fund Management: Gopal Agrawal. Education: Mr.Agrawal is a B.E and MBM.. Experience: Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.",
+        "metadata": {
+            "scheme_name": "HDFC Large Cap Fund Direct Growth",
+            "slug": "hdfc-large-cap-fund-direct-growth",
+            "section": "fund_management",
+            "manager_name": "Gopal Agrawal",
             "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth"
         }
     },
     {
         "id": "hdfc-defence-fund-direct-growth#overview",
-        "text": "[HDFC Defence Fund Direct Growth] Category: Equity - Thematic. Risk Description: Very High risk. NAV: 32.323 (as of 07-Dec-2026). AUM: \u20b911130.7 Cr. Launch Date: 02-Jun-2023.",
+        "text": "[HDFC Defence Fund Direct Growth] Category: Equity - Thematic. Risk Description: Very High risk. NAV: 32.606 (as of 09-Dec-2026). AUM: \u20b911130.7 Cr. Launch Date: 02-Jun-2023.",
         "metadata": {
             "scheme_name": "HDFC Defence Fund Direct Growth",
             "slug": "hdfc-defence-fund-direct-growth",
@@ -134,17 +145,6 @@
     },
     {
         "id": "hdfc-defence-fund-direct-growth#fund_management#1",
-        "text": "[HDFC Defence Fund Direct Growth] Fund Management: Dhruv Muchhal. Education: Mr. Dhruv has done B.Com, CA and CFA. Experience: Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
-        "metadata": {
-            "scheme_name": "HDFC Defence Fund Direct Growth",
-            "slug": "hdfc-defence-fund-direct-growth",
-            "section": "fund_management",
-            "manager_name": "Dhruv Muchhal",
-            "source_url": "https://groww.in/mutual-funds/hdfc-defence-fund-direct-growth"
-        }
-    },
-    {
-        "id": "hdfc-defence-fund-direct-growth#fund_management#2",
         "text": "[HDFC Defence Fund Direct Growth] Fund Management: Rahul Baijal. Education: Mr. Baijal has done PGDM(MBA) from IIM Calcutta and is an engineering graduate of Delhi college of Engineering. Experience: Prior to joining HDFC Mutual Fund, he has worked with Sundaram Mutual Fund, Bharti AXA Life Insurance, TVF Capital, HSBC Securities, Credit Suisse Securities & Standard Chartered Bank.",
         "metadata": {
             "scheme_name": "HDFC Defence Fund Direct Growth",
@@ -155,8 +155,30 @@
         }
     },
     {
+        "id": "hdfc-defence-fund-direct-growth#fund_management#2",
+        "text": "[HDFC Defence Fund Direct Growth] Fund Management: Bhagyesh Kagalkar. Education: Mr. Kagalkar is a B.E. (Production) and MMS (Finance). Experience: Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.",
+        "metadata": {
+            "scheme_name": "HDFC Defence Fund Direct Growth",
+            "slug": "hdfc-defence-fund-direct-growth",
+            "section": "fund_management",
+            "manager_name": "Bhagyesh Kagalkar",
+            "source_url": "https://groww.in/mutual-funds/hdfc-defence-fund-direct-growth"
+        }
+    },
+    {
+        "id": "hdfc-defence-fund-direct-growth#fund_management#3",
+        "text": "[HDFC Defence Fund Direct Growth] Fund Management: Gopal Agrawal. Education: Mr.Agrawal is a B.E and MBM.. Experience: Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.",
+        "metadata": {
+            "scheme_name": "HDFC Defence Fund Direct Growth",
+            "slug": "hdfc-defence-fund-direct-growth",
+            "section": "fund_management",
+            "manager_name": "Gopal Agrawal",
+            "source_url": "https://groww.in/mutual-funds/hdfc-defence-fund-direct-growth"
+        }
+    },
+    {
         "id": "hdfc-small-cap-fund-direct-growth#overview",
-        "text": "[HDFC Small Cap Fund Direct Growth] Category: Equity - Small Cap. Risk Description: Moderately High Riskometer risk. NAV: 157.254 (as of 07-Dec-2026). AUM: \u20b938960.36 Cr. Launch Date: 01-Jan-2013.",
+        "text": "[HDFC Small Cap Fund Direct Growth] Category: Equity - Small Cap. Risk Description: Moderately High Riskometer risk. NAV: 157.902 (as of 09-Dec-2026). AUM: \u20b938960.36 Cr. Launch Date: 01-Jan-2013.",
         "metadata": {
             "scheme_name": "HDFC Small Cap Fund Direct Growth",
             "slug": "hdfc-small-cap-fund-direct-growth",
@@ -238,8 +260,19 @@
         }
     },
     {
+        "id": "hdfc-small-cap-fund-direct-growth#fund_management#3",
+        "text": "[HDFC Small Cap Fund Direct Growth] Fund Management: Bhagyesh Kagalkar. Education: Mr. Kagalkar is a B.E. (Production) and MMS (Finance). Experience: Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.",
+        "metadata": {
+            "scheme_name": "HDFC Small Cap Fund Direct Growth",
+            "slug": "hdfc-small-cap-fund-direct-growth",
+            "section": "fund_management",
+            "manager_name": "Bhagyesh Kagalkar",
+            "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth"
+        }
+    },
+    {
         "id": "hdfc-mid-cap-fund-direct-growth#overview",
-        "text": "[HDFC Mid Cap Fund Direct Growth] Category: Equity - Mid Cap. Risk Description: Moderately High risk. NAV: 233.531 (as of 07-Dec-2026). AUM: \u20b9100687.07 Cr. Launch Date: 01-Jan-2013.",
+        "text": "[HDFC Mid Cap Fund Direct Growth] Category: Equity - Mid Cap. Risk Description: Moderately High risk. NAV: 234.93 (as of 09-Dec-2026). AUM: \u20b9100687.07 Cr. Launch Date: 01-Jan-2013.",
         "metadata": {
             "scheme_name": "HDFC Mid Cap Fund Direct Growth",
             "slug": "hdfc-mid-cap-fund-direct-growth",
@@ -300,18 +333,29 @@
     },
     {
         "id": "hdfc-mid-cap-fund-direct-growth#fund_management#1",
-        "text": "[HDFC Mid Cap Fund Direct Growth] Fund Management: Dhruv Muchhal. Education: Mr. Dhruv has done B.Com, CA and CFA. Experience: Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
+        "text": "[HDFC Mid Cap Fund Direct Growth] Fund Management: Bhagyesh Kagalkar. Education: Mr. Kagalkar is a B.E. (Production) and MMS (Finance). Experience: Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.",
         "metadata": {
             "scheme_name": "HDFC Mid Cap Fund Direct Growth",
             "slug": "hdfc-mid-cap-fund-direct-growth",
             "section": "fund_management",
-            "manager_name": "Dhruv Muchhal",
+            "manager_name": "Bhagyesh Kagalkar",
+            "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
+        }
+    },
+    {
+        "id": "hdfc-mid-cap-fund-direct-growth#fund_management#2",
+        "text": "[HDFC Mid Cap Fund Direct Growth] Fund Management: Gopal Agrawal. Education: Mr.Agrawal is a B.E and MBM.. Experience: Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.",
+        "metadata": {
+            "scheme_name": "HDFC Mid Cap Fund Direct Growth",
+            "slug": "hdfc-mid-cap-fund-direct-growth",
+            "section": "fund_management",
+            "manager_name": "Gopal Agrawal",
             "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth"
         }
     },
     {
         "id": "hdfc-gold-etf-fund-of-fund-direct-plan-growth#overview",
-        "text": "[HDFC Gold ETF Fund of Fund Direct Plan Growth] Category: Commodities - Gold. Risk Description: Moderately High Riskometer risk. NAV: 39.994 (as of 07-Dec-2026). AUM: \u20b911488.11 Cr. Launch Date: 01-Jan-2013.",
+        "text": "[HDFC Gold ETF Fund of Fund Direct Plan Growth] Category: Commodities - Gold. Risk Description: Moderately High Riskometer risk. NAV: 39.8148 (as of 09-Dec-2026). AUM: \u20b911488.11 Cr. Launch Date: 01-Jan-2013.",
         "metadata": {
             "scheme_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
             "slug": "hdfc-gold-etf-fund-of-fund-direct-plan-growth",

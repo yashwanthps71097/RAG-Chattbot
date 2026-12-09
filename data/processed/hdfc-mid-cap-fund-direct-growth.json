@@ -1,6 +1,6 @@
 {
     "title": "HDFC Mid Cap Fund Direct Growth",
-    "overview": "Category: Equity - Mid Cap. Risk Description: Moderately High risk. NAV: 233.531 (as of 07-Dec-2026). AUM: \u20b9100687.07 Cr. Launch Date: 01-Jan-2013.",
+    "overview": "Category: Equity - Mid Cap. Risk Description: Moderately High risk. NAV: 234.93 (as of 09-Dec-2026). AUM: \u20b9100687.07 Cr. Launch Date: 01-Jan-2013.",
     "expense_ratio": "Expense Ratio: 0.73%",
     "exit_load": "Exit Load: Exit load of 1% if redeemed within 1 year.",
     "minimum_investment": "Minimum SIP Investment: \u20b9100. Minimum Additional Investment: \u20b9100.",
@@ -11,8 +11,12 @@
             "bio": "Education: Mr. Setalvad is a B. Sc and MBA from University of North Carolina.. Experience: Prior to joining HDFC AMC he has worked with New Vernon Advisory Services Ltd., HDFC AMC and ING Barings N.V."
         },
         {
-            "name": "Dhruv Muchhal",
-            "bio": "Education: Mr. Dhruv has done B.Com, CA and CFA. Experience: Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells"
+            "name": "Bhagyesh Kagalkar",
+            "bio": "Education: Mr. Kagalkar is a B.E. (Production) and MMS (Finance). Experience: Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust."
+        },
+        {
+            "name": "Gopal Agrawal",
+            "bio": "Education: Mr.Agrawal is a B.E and MBM.. Experience: Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL."
         }
     ]
 }
